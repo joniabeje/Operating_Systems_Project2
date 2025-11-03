@@ -137,4 +137,4 @@ Restaurant is closed!
 
 ---
 
-*Created with ❤️ by Nathnael Bereketab & Jonathan Abeje*
+*Created by Nathnael Bereketab & Jonathan Abeje*
