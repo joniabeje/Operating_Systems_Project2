@@ -1,6 +1,7 @@
 # Operating Systems – Project 2: Synchronization
 
 **By:** Nathnael Bereketab & Jonathan Abeje  
+
 **Course:** Operating Systems  
 
 ##  Overview
