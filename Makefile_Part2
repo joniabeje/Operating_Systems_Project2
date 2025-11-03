@@ -1,0 +1,28 @@
+# ==========================================
+# Project 2: Part 2 - Thread Synchronization using Monitors and Condition Variables
+# Nathnael Bereketab and Jonathan Abeje
+# ==========================================
+
+CC = gcc
+CFLAGS = -pthread -std=c99 -Wall -Wextra
+
+# Executable name
+TARGET = main
+
+# Source files
+SRC = BENSCHILLIBOWL.c main.c
+
+# Header file
+DEPS = BENSCHILLIBOWL.h
+
+# Default build
+$(TARGET): $(SRC) $(DEPS)
+	$(CC) $(SRC) -o $(TARGET) $(CFLAGS)
+
+# Run the restaurant simulation
+run: $(TARGET)
+	./$(TARGET)
+
+# Clean up compiled files
+clean:
+	rm -f $(TARGET) *.o
